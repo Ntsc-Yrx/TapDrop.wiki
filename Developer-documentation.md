@@ -299,13 +299,13 @@ Since each action only occupies one sc moment, multiple actions can be used at t
 
 Latest warning: Using too many commands at once will cause noticeable stuttering!
 
-# in
+## v
 
 ---
 
 > Tdp is not implemented, Te is not implemented
 
-'in/set/8/10'  
+'v/set/8/10'  
 
 Set variable 8 to 8
 
@@ -329,7 +329,7 @@ Set the value of variable 8 to the expression
 | dynamic reading | for scores, combos, cnt_all, cnt_success, cnt_prefect, | pairs of scores/combos/notes that have appeared/notes that have been hit/notes that have been hit perfectly, etc
 | Cos, sin, etc. + numeric| mathematical functions (usage: e.g cos90, sin15)|
 
-# in
+## w
 
 ---
 
@@ -339,7 +339,7 @@ Set the value of variable 8 to the expression
 Print text, default white, only support numbers, letters, some symbols. Pseudonyms may be supported in the future.
 (If the song background uses stamp technology, Chinese characters can be supported, and colors can be customized)
 
-# b
+## b
 
 ---
 
@@ -359,7 +359,7 @@ Apply a template 1 effect to the background
 'B/EFE/...'
 Custom effects, undeveloped
 
-# More
+## More
 
 **3D mode (SPECIAL)**
 > Tdp has been implemented, Te has not

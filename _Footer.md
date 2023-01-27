@@ -1,3 +1,3 @@
-© Ntsc(Ntsc-Yrx) 2022-2023
+© Ntsc(Ntsc-Yrx) 2022-2023   
 
-Based on Scratch 3
+**TapDrop** , Based on Scratch 3

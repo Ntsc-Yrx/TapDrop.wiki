@@ -1,4 +1,5 @@
-[Game link]（ https://www.ccw.site/detail/63b13315a3e44c0baf0488d2?inviteCode=XV4Lpem01r5UtUO1 ) 
+[Game link(Chinese Only)](https://www.ccw.site/detail/63b13315a3e44c0baf0488d2?inviteCode=XV4Lpem01r5UtUO1)
+# Game is available NOW on [scratch.mit.edu](https://scratch.mit.edu/projects/803866988)
 Dear player, hello! Thank you very much for playing Tap! Drop (hereinafter referred to as Tdp)
 This preliminary tutorial will guide you to understand the operation of Tdp. Let's have a look!
 ### Game play
